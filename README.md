@@ -22,7 +22,7 @@ A Python script that automatically organizes files into separate folders based o
 
 3. Run the script:
     ```bash
-    python organizer.py
+    python automated_file_organizer.py
     ```
 
 4. Enjoy an organized folder!
